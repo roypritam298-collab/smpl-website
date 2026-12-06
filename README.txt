@@ -1,0 +1,2 @@
+SMPL website starter
+Open index.html in a browser after extracting the ZIP. No dependencies required. Navigation uses hash routes. To publish, upload the three website files to a GitHub Pages repository and enable Pages from the repository settings. Edit site.js to update content and style.css to update appearance. Replace placeholders with verified publication records, approved photographs, experimental videos and contact information. The hero SVG is conceptual, not experimental data. Confirm institutional branding and content before public release.
